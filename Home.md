@@ -1,4 +1,3 @@
-# WeatherLCD-RPi
 Welcome to the WeatherLCD-RPi wiki!
 
 ## Getting Started Guide
